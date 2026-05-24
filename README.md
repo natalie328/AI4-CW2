@@ -4,3 +4,8 @@
 - Compare to the other models. 
 - Use R^2 as primary performance metric? This seems to align with what we all done.
 - Any other ideas you have give a try, it seems they really want us to experiment.
+
+## Contribution
+Name : Biakpara Natalie Kosisochukwu
+Matric Number : ADUN/FS/SEN/22/012
+COURSE CODE : SEN 406 ASSIGNMENT SUBMISSION
